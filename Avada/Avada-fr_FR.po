@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Avada\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/Avada\n"
-"POT-Creation-Date: 2026-12-09 16:12:36+00:00\n"
+"POT-Creation-Date: 2026-12-16 09:52:29+00:00\n"
 "PO-Revision-Date: 2022-04-12 09:28+0100\n"
 "Last-Translator: Cédric - COMITRONIC-BTI <comitronicbti93@gmail.com>\n"
 "Language-Team: Aurélien PIERRE <contact@aurelienpierre.com>\n"
@@ -118,7 +118,7 @@ msgstr "Rechercher sur le forum..."
 # @ Avada
 #: bbpress/form-search.php:19 includes/avada-functions.php:910
 #: includes/class-avada-layout-bbpress.php:148
-#: includes/class-avada-megamenu-framework.php:310
+#: includes/class-avada-megamenu-framework.php:336
 #: includes/lib/inc/class-fusion-searchform.php:86
 #: includes/lib/inc/fusion-app/helpers.php:315
 #: includes/lib/inc/redux/custom-fields/iconpicker/field_iconpicker.php:55
@@ -174,10 +174,10 @@ msgstr[1] "% Commentaires"
 #: includes/class-avada-layout-bbpress.php:224
 #: includes/class-avada-layout-bbpress.php:249
 #: includes/class-avada-layout-bbpress.php:271
-#: includes/class-avada-woocommerce.php:920
+#: includes/class-avada-woocommerce.php:922
 #: includes/lib/inc/class-fusion-scripts.php:649
 #: includes/lib/inc/functions.php:1137
-#: includes/lib/inc/fusion-app/helpers.php:653 single-wpfc_sermon.php:21
+#: includes/lib/inc/fusion-app/helpers.php:656 single-wpfc_sermon.php:21
 #: single.php:20
 msgid "Previous"
 msgstr "Précédent"
@@ -188,10 +188,10 @@ msgstr "Précédent"
 #: includes/class-avada-layout-bbpress.php:225
 #: includes/class-avada-layout-bbpress.php:250
 #: includes/class-avada-layout-bbpress.php:272
-#: includes/class-avada-woocommerce.php:921
+#: includes/class-avada-woocommerce.php:923
 #: includes/lib/inc/class-fusion-scripts.php:648
 #: includes/lib/inc/functions.php:1183
-#: includes/lib/inc/fusion-app/helpers.php:654 single-wpfc_sermon.php:22
+#: includes/lib/inc/fusion-app/helpers.php:657 single-wpfc_sermon.php:22
 #: single.php:21
 msgid "Next"
 msgstr "Suivant"
@@ -232,7 +232,7 @@ msgstr "Site Internet"
 
 # @ Avada
 #: comments.php:78 includes/class-avada-nav-walker-megamenu.php:176
-#: includes/lib/inc/fusion-app/helpers.php:741
+#: includes/lib/inc/fusion-app/helpers.php:744
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/slides/field_slides.php:174
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/slides/field_slides.php:228
 #: includes/metaboxes/tabs/tab_form_submission.php:170
@@ -598,12 +598,14 @@ msgid "None"
 msgstr "Aucun"
 
 #: includes/admin-screens/performance.php:79
+#: includes/class-avada-megamenu-framework.php:290
 #: includes/metaboxes/tabs/tab_off_canvas_rules.php:243
 #: includes/options/extra.php:1173
 msgid "Mobile"
 msgstr "Mobile"
 
 #: includes/admin-screens/performance.php:80
+#: includes/class-avada-megamenu-framework.php:289
 #: includes/metaboxes/tabs/tab_off_canvas_rules.php:241
 #: includes/options/extra.php:1172
 msgid "Desktop"
@@ -653,11 +655,11 @@ msgstr "Désactiver les fonctions inutilisées"
 
 #: includes/admin-screens/performance.php:126
 #: includes/class-avada-megamenu-framework.php:201
-#: includes/class-avada-megamenu-framework.php:421
-#: includes/class-avada-megamenu-framework.php:464
-#: includes/class-avada-megamenu-framework.php:488
-#: includes/class-avada-megamenu-framework.php:565
-#: includes/class-avada-megamenu-framework.php:658
+#: includes/class-avada-megamenu-framework.php:447
+#: includes/class-avada-megamenu-framework.php:490
+#: includes/class-avada-megamenu-framework.php:514
+#: includes/class-avada-megamenu-framework.php:591
+#: includes/class-avada-megamenu-framework.php:684
 #: includes/lib/inc/class-fusion-settings.php:598
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:217
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:228
@@ -668,7 +670,7 @@ msgstr "Désactiver les fonctions inutilisées"
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:318
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:329
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:340
-#: includes/lib/inc/fusion-app/helpers.php:551
+#: includes/lib/inc/fusion-app/helpers.php:554
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/switch/field_switch.php:45
 #: includes/metaboxes/tabs/tab_form_notifications.php:70
 #: includes/metaboxes/tabs/tab_page.php:227 includes/options/advanced.php:494
@@ -679,11 +681,11 @@ msgstr "Activé"
 
 #: includes/admin-screens/performance.php:127
 #: includes/class-avada-megamenu-framework.php:203
-#: includes/class-avada-megamenu-framework.php:422
-#: includes/class-avada-megamenu-framework.php:465
-#: includes/class-avada-megamenu-framework.php:489
-#: includes/class-avada-megamenu-framework.php:566
-#: includes/class-avada-megamenu-framework.php:659
+#: includes/class-avada-megamenu-framework.php:448
+#: includes/class-avada-megamenu-framework.php:491
+#: includes/class-avada-megamenu-framework.php:515
+#: includes/class-avada-megamenu-framework.php:592
+#: includes/class-avada-megamenu-framework.php:685
 #: includes/lib/inc/class-fusion-settings.php:598
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:218
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:229
@@ -694,7 +696,7 @@ msgstr "Activé"
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:319
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:330
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:341
-#: includes/lib/inc/fusion-app/helpers.php:552
+#: includes/lib/inc/fusion-app/helpers.php:555
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/switch/field_switch.php:48
 #: includes/metaboxes/tabs/tab_form_notifications.php:71
 #: includes/metaboxes/tabs/tab_page.php:228 includes/options/advanced.php:495
@@ -805,7 +807,7 @@ msgstr ""
 
 # @ Avada
 #: includes/admin-screens/performance.php:203
-#: includes/class-avada-woocommerce.php:2355
+#: includes/class-avada-woocommerce.php:2357
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/slides/field_slides.php:166
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/slides/field_slides.php:221
 #: includes/metaboxes/options/options_es.php:17
@@ -815,7 +817,7 @@ msgstr "Titre"
 
 #: includes/admin-screens/performance.php:204
 #: includes/class-avada-admin.php:1485 includes/class-awb-setup-wizard.php:1440
-#: includes/lib/inc/fusion-app/helpers.php:692
+#: includes/lib/inc/fusion-app/helpers.php:695
 #: includes/metaboxes/metaboxes.php:722
 #: includes/metaboxes/tabs/tab_content.php:24
 #: includes/metaboxes/tabs/tab_sidebars.php:291
@@ -910,7 +912,7 @@ msgid "Search Font Families"
 msgstr "Rechercher les familles de polices"
 
 #: includes/admin-screens/performance.php:308
-#: includes/lib/inc/fusion-app/helpers.php:606
+#: includes/lib/inc/fusion-app/helpers.php:609
 #: includes/lib/inc/fusion-app/templates/options/typography.php:160
 #: includes/lib/inc/fusion-app/templates/typography-set.php:101
 #: includes/lib/inc/redux/custom-fields/typography/field_typography.php:203
@@ -1419,8 +1421,8 @@ msgstr "Erreur "
 # @ Avada
 #: includes/admin-screens/prebuilt-websites-demo.php:27
 #: includes/class-awb-views-count.php:114
-#: includes/lib/inc/fusion-app/helpers.php:572
-#: includes/lib/inc/fusion-app/helpers.php:678
+#: includes/lib/inc/fusion-app/helpers.php:575
+#: includes/lib/inc/fusion-app/helpers.php:681
 #: includes/lib/inc/redux/custom-fields/spacing/field_border_radius.php:84
 #: includes/lib/inc/redux/custom-fields/spacing/field_spacing.php:84
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/border/field_border.php:128
@@ -1537,9 +1539,9 @@ msgstr "Supprimer le contenu"
 # @ Avada
 #: includes/admin-screens/prebuilt-websites-import-modal.php:98
 #: includes/admin-screens/prebuilt-websites-import-modal.php:114
-#: includes/class-avada-megamenu-framework.php:1032
+#: includes/class-avada-megamenu-framework.php:1058
 #: includes/class-avada-nav-walker-megamenu.php:249
-#: includes/lib/inc/fusion-app/helpers.php:636
+#: includes/lib/inc/fusion-app/helpers.php:639
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/background/field_background.php:325
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/media/field_media.php:209
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/multi_text/field_multi_text.php:74
@@ -2161,7 +2163,7 @@ msgstr ""
 #: includes/class-avada-taxonomy-meta.php:308
 #: includes/class-avada-taxonomy-meta.php:451
 #: includes/lib/inc/class-fusion-images.php:1088
-#: includes/lib/inc/fusion-app/helpers.php:607
+#: includes/lib/inc/fusion-app/helpers.php:610
 #: includes/lib/inc/fusion-app/templates/front-end-toolbar.php:160
 #: includes/lib/inc/fusion-app/templates/options/typography.php:218
 #: includes/lib/inc/redux/custom-fields/typography/field_typography.php:287
@@ -2224,7 +2226,7 @@ msgstr ""
 
 # @ Avada
 #: includes/admin-screens/setup.php:530
-#: includes/lib/inc/fusion-app/helpers.php:676 includes/options/logo.php:32
+#: includes/lib/inc/fusion-app/helpers.php:679 includes/options/logo.php:32
 #: includes/options/logo.php:40 templates/logo.php:60
 msgid "Logo"
 msgstr "Logo"
@@ -2380,7 +2382,7 @@ msgid "Forms"
 msgstr "Formulaires"
 
 #: includes/admin-screens/setup.php:910 includes/class-avada-admin-bar.php:69
-#: includes/class-avada-megamenu-framework.php:522
+#: includes/class-avada-megamenu-framework.php:548
 #: includes/lib/inc/fusion-app/class-fusion-app.php:1202
 #: includes/metaboxes/tabs/tab_form_submission.php:240
 #: includes/options/typography.php:331
@@ -2434,7 +2436,7 @@ msgstr ""
 #: includes/avada-app/panel/templates/sidebar.php:31 includes/bootstrap.php:692
 #: includes/class-avada-admin-bar.php:61 includes/class-avada-admin.php:600
 #: includes/class-avada-megamenu-framework.php:219
-#: includes/class-avada-megamenu-framework.php:587
+#: includes/class-avada-megamenu-framework.php:613
 #: includes/lib/inc/class-fusion-featured-image.php:168
 #: includes/lib/inc/fusion-app/helpers.php:210
 #: includes/lib/inc/fusion-app/templates/modal-dialog-more.php:34
@@ -3535,11 +3537,11 @@ msgstr ""
 
 # @ Avada
 #: includes/avada-app/class-fusion-panel.php:524
-#: includes/class-avada-megamenu-framework.php:1065
+#: includes/class-avada-megamenu-framework.php:1091
 #: includes/class-avada-nav-walker-megamenu.php:259
 #: includes/lib/inc/class-awb-widget-style.php:438
 #: includes/lib/inc/fusion-app/helpers.php:322
-#: includes/lib/inc/fusion-app/helpers.php:705
+#: includes/lib/inc/fusion-app/helpers.php:708
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -3568,7 +3570,7 @@ msgstr "Couleur invalide"
 
 #: includes/avada-app/class-fusion-panel.php:820
 #: includes/avada-app/class-fusion-panel.php:955
-#: includes/lib/inc/fusion-app/helpers.php:600 includes/options/privacy.php:995
+#: includes/lib/inc/fusion-app/helpers.php:603 includes/options/privacy.php:995
 msgid "Settings"
 msgstr "Réglages"
 
@@ -3602,7 +3604,7 @@ msgid "(no title)"
 msgstr "(sans titre)"
 
 #: includes/avada-app/class-fusion-panel.php:921
-#: includes/class-avada-woocommerce.php:2462
+#: includes/class-avada-woocommerce.php:2464
 msgid "Default Template"
 msgstr "Modèle par défaut"
 
@@ -3846,18 +3848,18 @@ msgid "No page specific options are available for this page."
 msgstr "Aucune option spécifique à la page n'est disponible pour cette page."
 
 # @ Avada
-#: includes/avada-functions.php:448 includes/lib/inc/fusion-app/helpers.php:658
+#: includes/avada-functions.php:448 includes/lib/inc/fusion-app/helpers.php:661
 #: includes/options/blog.php:880
 msgid "Related Posts"
 msgstr "Articles similaires"
 
 # @ Avada
-#: includes/avada-functions.php:451 includes/lib/inc/fusion-app/helpers.php:659
+#: includes/avada-functions.php:451 includes/lib/inc/fusion-app/helpers.php:662
 #: includes/options/portfolio.php:704
 msgid "Related Projects"
 msgstr "Projets connexes"
 
-#: includes/avada-functions.php:454 includes/lib/inc/fusion-app/helpers.php:660
+#: includes/avada-functions.php:454 includes/lib/inc/fusion-app/helpers.php:663
 msgid "Related Faqs"
 msgstr "FAQ liées"
 
@@ -3955,7 +3957,7 @@ msgid "Learn How To Import Sliders"
 msgstr "Apprendre comment importer des sliders"
 
 #: includes/avada-functions.php:1524
-#: includes/lib/inc/fusion-app/helpers.php:674 includes/options/menu.php:79
+#: includes/lib/inc/fusion-app/helpers.php:677 includes/options/menu.php:79
 #: includes/options/menu.php:103
 msgid "Main Menu"
 msgstr "Menu principal"
@@ -4297,7 +4299,7 @@ msgid "Reset Avada Caches"
 msgstr "Réinitialiser les caches d’Avada"
 
 #: includes/class-avada-admin-bar.php:161 includes/class-avada-admin.php:276
-#: includes/class-avada-woocommerce.php:1211
+#: includes/class-avada-woocommerce.php:1213
 msgid "Dashboard"
 msgstr "Tableau de bord"
 
@@ -4419,7 +4421,7 @@ msgstr "Politique de soutien"
 #. translators: The iconset name.
 #: includes/class-avada-admin.php:923
 #: includes/class-avada-woocommerce-variations.php:973
-#: includes/lib/inc/fusion-app/helpers.php:673
+#: includes/lib/inc/fusion-app/helpers.php:676
 #: includes/lib/inc/redux/custom-fields/iconpicker/field_iconpicker.php:115
 msgid "No Results in \"%s\""
 msgstr "Aucun résultat dans %s"
@@ -4526,7 +4528,7 @@ msgid ""
 msgstr ""
 
 #: includes/class-avada-admin.php:1500
-#: includes/lib/inc/fusion-app/helpers.php:691
+#: includes/lib/inc/fusion-app/helpers.php:694
 msgid ""
 "The import process has timed out, but already imported steps have been "
 "saved. Click \"continue\", and the importer will attempt to complete the "
@@ -4756,6 +4758,7 @@ msgid "S"
 msgstr "S"
 
 #: includes/class-avada-block-editor.php:370
+#: includes/class-avada-megamenu-framework.php:302
 #: includes/class-awb-setup-wizard.php:2015
 #: includes/options/typography.php:1243
 msgid "Normal"
@@ -4796,7 +4799,7 @@ msgstr "XXL"
 #: includes/class-avada-eventscalendar.php:290
 #: includes/class-avada-eventscalendar.php:322
 #: includes/class-avada-eventscalendar.php:354
-#: includes/class-avada-woocommerce.php:2151
+#: includes/class-avada-woocommerce.php:2153
 msgid "NOTE"
 msgstr "REMARQUE"
 
@@ -5085,11 +5088,47 @@ msgstr ""
 "Ajoutez le nom de la classe de la Fenêtre Modale que vous souhaitez ouvrir "
 "en cliquant sur le menu."
 
-#: includes/class-avada-megamenu-framework.php:292
+#: includes/class-avada-megamenu-framework.php:283
+msgid "Menu Mode Visibility"
+msgstr ""
+
+#: includes/class-avada-megamenu-framework.php:284
+msgid ""
+"Show the item in both modes of the Menu element, or only in its desktop or "
+"its mobile menu. The menu switches to its mobile mode at the Menu element's "
+"\"Collapse to Mobile Breakpoint\". Browsers zoomed in far also get the "
+"mobile menu, so an item shown only in the desktop menu should also be "
+"reachable another way."
+msgstr ""
+
+#: includes/class-avada-megamenu-framework.php:288
+#: includes/class-avada-megamenu-framework.php:301
+#: includes/metaboxes/tabs/tab_sidebars.php:328
+#: includes/options/sidebars.php:107
+msgid "Both"
+msgstr "Les deux"
+
+#: includes/class-avada-megamenu-framework.php:296
+msgid "Sticky Visibility"
+msgstr ""
+
+#: includes/class-avada-megamenu-framework.php:297
+msgid ""
+"Show the item in both modes of the sticky container the Menu element is in, "
+"or only in its normal or its sticky mode. Applies only to a Menu element in "
+"a sticky container."
+msgstr ""
+
+#: includes/class-avada-megamenu-framework.php:303
+#: includes/metaboxes/tabs/tab_template.php:428
+msgid "Sticky"
+msgstr "Épinglé"
+
+#: includes/class-avada-megamenu-framework.php:318
 msgid "Avada Special Menu Items"
 msgstr "Articles de menu spécial Avada"
 
-#: includes/class-avada-megamenu-framework.php:304
+#: includes/class-avada-megamenu-framework.php:330
 msgid ""
 "<strong>IMPORTANT NOTE:</strong> These items only work in Avada Builder Menu "
 "element."
@@ -5097,45 +5136,45 @@ msgstr ""
 "<strong>NOTE IMPORTANTE :</strong> Ces éléments ne fonctionnent que dans "
 "l’élément Menu Constructeur Avada."
 
-#: includes/class-avada-megamenu-framework.php:311
+#: includes/class-avada-megamenu-framework.php:337
 msgid "Log Out"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:312
+#: includes/class-avada-megamenu-framework.php:338
 msgid "Sliding Bar Toggle"
 msgstr "Contrôle l'aspect de la barre latérale basculante"
 
-#: includes/class-avada-megamenu-framework.php:313
+#: includes/class-avada-megamenu-framework.php:339
 msgid "Off Canvas Toggle"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:316
+#: includes/class-avada-megamenu-framework.php:342
 msgid "WooCommerce Cart"
 msgstr "Panier WooCommerce"
 
-#: includes/class-avada-megamenu-framework.php:317
+#: includes/class-avada-megamenu-framework.php:343
 msgid "WooCommerce My Account"
 msgstr "WooCommerce Mon Compte"
 
-#: includes/class-avada-megamenu-framework.php:340
+#: includes/class-avada-megamenu-framework.php:366
 #: includes/class-avada-woocommerce-variations.php:160
-#: includes/lib/inc/fusion-app/helpers.php:755
+#: includes/lib/inc/fusion-app/helpers.php:758
 msgid "Select all"
 msgstr "Tout sélectionner"
 
-#: includes/class-avada-megamenu-framework.php:343
+#: includes/class-avada-megamenu-framework.php:369
 msgid "Add to menu"
 msgstr "Ajouter au menu"
 
-#: includes/class-avada-megamenu-framework.php:383
+#: includes/class-avada-megamenu-framework.php:409
 msgid "Select Off Canvas"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:394
+#: includes/class-avada-megamenu-framework.php:420
 msgid "Important Note"
 msgstr "Note importante"
 
-#: includes/class-avada-megamenu-framework.php:395
+#: includes/class-avada-megamenu-framework.php:421
 msgid ""
 "Avada Special Menu Items can only be used as top-level items. Please move "
 "the item to top-level to see the available options."
@@ -5144,27 +5183,27 @@ msgstr ""
 "de premier niveau. Veuillez déplacer l'élément au niveau supérieur pour voir "
 "les options disponibles."
 
-#: includes/class-avada-megamenu-framework.php:408
+#: includes/class-avada-megamenu-framework.php:434
 msgid "Special Link Type"
 msgstr "Type de lien spécial"
 
-#: includes/class-avada-megamenu-framework.php:409
+#: includes/class-avada-megamenu-framework.php:435
 msgid "Select to add a special link type."
 msgstr "Sélectionnez pour ajouter un type de lien spécial."
 
-#: includes/class-avada-megamenu-framework.php:416
+#: includes/class-avada-megamenu-framework.php:442
 msgid "Show WooCommerce Cart Counter"
 msgstr "Afficher WooCommerce Cart Counter"
 
-#: includes/class-avada-megamenu-framework.php:417
+#: includes/class-avada-megamenu-framework.php:443
 msgid "Turn on to show the cart products counter."
 msgstr "Allumez pour montrer le compteur de produits du chariot."
 
-#: includes/class-avada-megamenu-framework.php:435
+#: includes/class-avada-megamenu-framework.php:461
 msgid "Cart Counter Display"
 msgstr "Présentoir de comptoir de chariot"
 
-#: includes/class-avada-megamenu-framework.php:436
+#: includes/class-avada-megamenu-framework.php:462
 msgid ""
 "Select the display style you would like for the cart counter.  Badge display "
 "will be smaller and positioned on the top corner of the menu item.  Note: "
@@ -5175,46 +5214,46 @@ msgstr ""
 "supérieur de l'élément de menu.  Remarque : le style de badge ne sera "
 "utilisé que dans l'élément de menu."
 
-#: includes/class-avada-megamenu-framework.php:441
-#: includes/class-avada-megamenu-framework.php:507
+#: includes/class-avada-megamenu-framework.php:467
+#: includes/class-avada-megamenu-framework.php:533
 #: includes/options/forms.php:413
 msgid "Inline"
 msgstr "En ligne"
 
-#: includes/class-avada-megamenu-framework.php:442
+#: includes/class-avada-megamenu-framework.php:468
 msgid "Badge"
 msgstr "Badge"
 
-#: includes/class-avada-megamenu-framework.php:459
+#: includes/class-avada-megamenu-framework.php:485
 msgid "Show WooCommerce Empty Cart Counter"
 msgstr "Afficher le compteur de paniers vides de WooCommerce"
 
-#: includes/class-avada-megamenu-framework.php:460
+#: includes/class-avada-megamenu-framework.php:486
 msgid "Turn on to show the cart counter when cart is empty."
 msgstr ""
 "Allumez pour montrer le compteur de chariot lorsque le chariot est vide."
 
-#: includes/class-avada-megamenu-framework.php:483
+#: includes/class-avada-megamenu-framework.php:509
 msgid "Show WooCommerce Cart Contents Dropdown"
 msgstr "Afficher la liste déroulante du contenu du panier WooCommerce"
 
-#: includes/class-avada-megamenu-framework.php:484
+#: includes/class-avada-megamenu-framework.php:510
 msgid "Turn on to show the cart contents dropdown."
 msgstr "Activez pour afficher la liste déroulante du contenu du panier."
 
-#: includes/class-avada-megamenu-framework.php:502
+#: includes/class-avada-megamenu-framework.php:528
 msgid "Search-Form Mode"
 msgstr "Mode formulaire de recherche"
 
-#: includes/class-avada-megamenu-framework.php:503
+#: includes/class-avada-megamenu-framework.php:529
 msgid "Select how your search-form will be displayed."
 msgstr "Sélectionnez l’affichage de votre formulaire de recherche."
 
-#: includes/class-avada-megamenu-framework.php:508
+#: includes/class-avada-megamenu-framework.php:534
 msgid "Dropdown"
 msgstr "Liste déroulante"
 
-#: includes/class-avada-megamenu-framework.php:509
+#: includes/class-avada-megamenu-framework.php:535
 #: includes/metaboxes/metaboxes.php:739
 #: includes/metaboxes/tabs/tab_off_canvas_design.php:168
 #: includes/metaboxes/tabs/tab_off_canvas_overlay.php:20
@@ -5224,52 +5263,52 @@ msgstr "Liste déroulante"
 msgid "Overlay"
 msgstr "Superposition"
 
-#: includes/class-avada-megamenu-framework.php:523
+#: includes/class-avada-megamenu-framework.php:549
 msgid "Select off canvas to show when click on menu item."
 msgstr ""
 
 # @ Avada
-#: includes/class-avada-megamenu-framework.php:552
+#: includes/class-avada-megamenu-framework.php:578
 msgid "Select Widget Area"
 msgstr "Choisir la zone des Widgets"
 
-#: includes/class-avada-megamenu-framework.php:563
+#: includes/class-avada-megamenu-framework.php:589
 #: includes/options/advanced.php:85 includes/options/menu.php:2870
 msgid "Legacy Mega Menu"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:568
+#: includes/class-avada-megamenu-framework.php:594
 msgid ""
 "Turn on to enable the legacy mega menu. Note this will only work for the "
 "main menu."
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:581
+#: includes/class-avada-megamenu-framework.php:607
 msgid "Legacy Mega Menu Wrapper Width"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:583
+#: includes/class-avada-megamenu-framework.php:609
 msgid "Max Width"
 msgstr "Largeur maximale"
 
-#: includes/class-avada-megamenu-framework.php:584
+#: includes/class-avada-megamenu-framework.php:610
 msgid "Fit Content"
 msgstr "Contenu adapté"
 
 #. translators: %s: "Global Options" link.
-#: includes/class-avada-megamenu-framework.php:587
+#: includes/class-avada-megamenu-framework.php:613
 msgid ""
 "Controls the width of legacy mega menu. In case of max width, it is taken "
 "from the site width option in %s. Note this overrides the column width "
 "option."
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:605
+#: includes/class-avada-megamenu-framework.php:631
 msgid "Legacy Mega Menu Number of Columns"
 msgstr ""
 
 # @ Avada
-#: includes/class-avada-megamenu-framework.php:607
+#: includes/class-avada-megamenu-framework.php:633
 #: includes/metaboxes/tabs/tab_off_canvas_design.php:115
 #: includes/metaboxes/tabs/tab_off_canvas_overlay.php:200
 #: includes/metaboxes/tabs/tab_seo.php:59
@@ -5279,23 +5318,23 @@ msgstr ""
 msgid "Auto"
 msgstr "Auto"
 
-#: includes/class-avada-megamenu-framework.php:615
+#: includes/class-avada-megamenu-framework.php:641
 msgid "Select the number of columns you want to use."
 msgstr "Sélectionnez le nombre de colonnes que vous voulez utiliser."
 
-#: includes/class-avada-megamenu-framework.php:633
+#: includes/class-avada-megamenu-framework.php:659
 msgid "Legacy Mega Menu Column Width"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:634
+#: includes/class-avada-megamenu-framework.php:660
 msgid "Set the width of the column. In percentage, ex 60%."
 msgstr "Saisissez la largeur des colonnes (en pourcentage, par ex. : 60%)."
 
-#: includes/class-avada-megamenu-framework.php:656
+#: includes/class-avada-megamenu-framework.php:682
 msgid "Legacy Mega Menu Column Title"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:661
+#: includes/class-avada-megamenu-framework.php:687
 msgid ""
 "Turn on to display item as linked column title. Turn off to display item as "
 "normal mega menu entry."
@@ -5303,45 +5342,45 @@ msgstr ""
 "Activez pour afficher l'élément en tant que titre de colonne lié. Désactivez "
 "pour afficher l'élément comme entrée de menu méga normale."
 
-#: includes/class-avada-megamenu-framework.php:679
+#: includes/class-avada-megamenu-framework.php:705
 msgid "Legacy Mega Menu Widget Area"
 msgstr ""
 
-#: includes/class-avada-megamenu-framework.php:681
+#: includes/class-avada-megamenu-framework.php:707
 msgid "Select a widget area to be used as the content for the column."
 msgstr ""
 "Sélectionnez une zone de Widgets à utiliser comme contenu de la colonne."
 
-#: includes/class-avada-megamenu-framework.php:939
+#: includes/class-avada-megamenu-framework.php:965
 #: includes/class-avada-woocommerce-variations.php:839
-#: includes/lib/inc/fusion-app/helpers.php:665
+#: includes/lib/inc/fusion-app/helpers.php:668
 msgid "Add Custom Icon Set"
 msgstr "Ajouter des icônes personnalisées"
 
-#: includes/class-avada-megamenu-framework.php:941
+#: includes/class-avada-megamenu-framework.php:967
 #: includes/class-avada-woocommerce-variations.php:836
 #: includes/lib/inc/fusion-app/helpers.php:449
 #: includes/metaboxes/metaboxes.php:2028
 msgid "Search Icons"
 msgstr "Chercher une icône"
 
-#: includes/class-avada-megamenu-framework.php:1031
+#: includes/class-avada-megamenu-framework.php:1057
 #: includes/lib/inc/fusion-app/helpers.php:367
 msgid "Edit"
 msgstr "Éditer"
 
-#: includes/class-avada-megamenu-framework.php:1033
+#: includes/class-avada-megamenu-framework.php:1059
 #: includes/class-avada-taxonomy-meta.php:1165
 #: includes/lib/inc/fusion-app/helpers.php:365
 msgid "Upload Image"
 msgstr "Télécharger l'image"
 
-#: includes/class-avada-megamenu-framework.php:1055
-#: includes/class-avada-megamenu-framework.php:1060
+#: includes/class-avada-megamenu-framework.php:1081
+#: includes/class-avada-megamenu-framework.php:1086
 msgid "Avada Menu Options"
 msgstr "Options du Menu Avada"
 
-#: includes/class-avada-megamenu-framework.php:1064
+#: includes/class-avada-megamenu-framework.php:1090
 #: includes/lib/inc/class-awb-widget-style.php:437
 #: includes/lib/inc/fusion-app/helpers.php:277
 #: includes/lib/inc/fusion-app/templates/front-end-toolbar.php:83
@@ -5349,11 +5388,11 @@ msgid "Save"
 msgstr "Sauvegarder"
 
 # @ Avada
-#: includes/class-avada-megamenu-framework.php:1162
+#: includes/class-avada-megamenu-framework.php:1188
 msgid "Search ..."
 msgstr "Rechercher..."
 
-#: includes/class-avada-megamenu-framework.php:1223
+#: includes/class-avada-megamenu-framework.php:1249
 msgid "Sorry, no posts matched your criteria."
 msgstr ""
 
@@ -5500,13 +5539,13 @@ msgstr "sous-élément"
 
 # @ Avada
 #: includes/class-avada-nav-walker-megamenu.php:163
-#: includes/lib/inc/fusion-app/helpers.php:748
+#: includes/lib/inc/fusion-app/helpers.php:751
 msgid "Move up"
 msgstr "Remonter"
 
 # @ Avada
 #: includes/class-avada-nav-walker-megamenu.php:165
-#: includes/lib/inc/fusion-app/helpers.php:745
+#: includes/lib/inc/fusion-app/helpers.php:748
 msgid "Move down"
 msgstr "Descendre"
 
@@ -6595,13 +6634,13 @@ msgid "Installing Plugin %1$s (%2$d/%3$d)"
 msgstr "L'extension %1$s (%2$d/%3$d) est en cours d'installation"
 
 #. translators: %s: The version, e.g. 7.0.
-#: includes/class-avada-upgrade.php:266
+#: includes/class-avada-upgrade.php:267
 msgid ""
 "Run the %s migration again? It converts the settings of that version once "
 "more."
 msgstr ""
 
-#: includes/class-avada-upgrade.php:267
+#: includes/class-avada-upgrade.php:268
 msgid "Run Migration"
 msgstr ""
 
@@ -6668,26 +6707,26 @@ msgid "Avada Button"
 msgstr "Bouton Avada"
 
 # @ woocommerce
-#: includes/class-avada-woocommerce.php:1061
+#: includes/class-avada-woocommerce.php:1063
 msgid "Clear selection"
 msgstr "Effacer la sélection"
 
 #. translators: Number.
-#: includes/class-avada-woocommerce.php:1864
+#: includes/class-avada-woocommerce.php:1866
 msgid "You Have %s Item In Your Cart"
 msgid_plural "You Have %s Items In Your Cart"
 msgstr[0] "Vous avez %s produit dans votre panier"
 msgstr[1] "Vous avez %s produits dans votre panier"
 
 # @ Avada
-#: includes/class-avada-woocommerce.php:2091
-#: includes/class-avada-woocommerce.php:2109
-#: includes/lib/inc/fusion-app/helpers.php:688
+#: includes/class-avada-woocommerce.php:2093
+#: includes/class-avada-woocommerce.php:2111
+#: includes/lib/inc/fusion-app/helpers.php:691
 msgid "Continue"
 msgstr "Continuer"
 
 #. translators: WC Customizer notice.
-#: includes/class-avada-woocommerce.php:2153
+#: includes/class-avada-woocommerce.php:2155
 msgid ""
 "You can control the <a href=\"%1$s\" target=\"_blank\">number of products "
 "per page</a> and the <a href=\"%2$s\" target=\"_blank\">number of columns "
@@ -6699,16 +6738,16 @@ msgstr ""
 "Options globales d'Avada."
 
 # @ Avada
-#: includes/class-avada-woocommerce.php:2346
+#: includes/class-avada-woocommerce.php:2348
 #: templates/wc-show-details-button.php:20
 msgid "Details"
 msgstr "Détails"
 
-#: includes/class-avada-woocommerce.php:2349
+#: includes/class-avada-woocommerce.php:2351
 msgid "Not all fields have been filled in correctly."
 msgstr "Certains champs ne sont pas correctement renseignés."
 
-#: includes/class-avada-woocommerce.php:2354
+#: includes/class-avada-woocommerce.php:2356
 #: templates/wc-quick-view-container.php:18
 msgid "Close product quick view"
 msgstr "Fermer la vue rapide du produit"
@@ -7355,7 +7394,7 @@ msgstr "Couleurs"
 
 # @ Avada
 #: includes/class-awb-setup-wizard.php:1438
-#: includes/lib/inc/fusion-app/helpers.php:599
+#: includes/lib/inc/fusion-app/helpers.php:602
 #: includes/options/typography.php:163
 msgid "Typography"
 msgstr "Typographie"
@@ -8394,7 +8433,7 @@ msgstr ""
 
 # @ Avada
 #: includes/lib/inc/class-awb-widget-style.php:208
-#: includes/lib/inc/fusion-app/helpers.php:507
+#: includes/lib/inc/fusion-app/helpers.php:510
 #: includes/metaboxes/tabs/tab_header.php:96
 #: includes/metaboxes/tabs/tab_off_canvas_design.php:26
 #: includes/metaboxes/tabs/tab_off_canvas_overlay.php:64
@@ -8417,7 +8456,7 @@ msgstr ""
 
 # @ Avada
 #: includes/lib/inc/class-awb-widget-style.php:222
-#: includes/lib/inc/fusion-app/helpers.php:530
+#: includes/lib/inc/fusion-app/helpers.php:533
 msgid "Border Size"
 msgstr "Taille de la bordure"
 
@@ -8452,7 +8491,7 @@ msgid "Dashed"
 msgstr "Tirets"
 
 #: includes/lib/inc/class-awb-widget-style.php:253
-#: includes/lib/inc/fusion-app/helpers.php:508
+#: includes/lib/inc/fusion-app/helpers.php:511
 #: includes/metaboxes/tabs/tab_off_canvas_design.php:276
 msgid "Border Color"
 msgstr "Couleur de la bordure"
@@ -8496,7 +8535,7 @@ msgstr "Hériter"
 #: includes/lib/inc/class-awb-widget-style.php:280
 #: includes/lib/inc/class-awb-widget-style.php:293
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:195
-#: includes/lib/inc/fusion-app/helpers.php:564
+#: includes/lib/inc/fusion-app/helpers.php:567
 #: includes/lib/inc/redux/custom-fields/spacing/field_spacing.php:129
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/border/field_border.php:162
 #: includes/lib/inc/widgets/class-fusion-widget-menu.php:188
@@ -8532,7 +8571,7 @@ msgstr "Gauche"
 #: includes/lib/inc/class-awb-widget-style.php:281
 #: includes/lib/inc/class-awb-widget-style.php:294
 #: includes/lib/inc/fusion-app/class-fusion-preferences.php:196
-#: includes/lib/inc/fusion-app/helpers.php:565
+#: includes/lib/inc/fusion-app/helpers.php:568
 #: includes/lib/inc/redux/custom-fields/spacing/field_spacing.php:115
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/border/field_border.php:148
 #: includes/lib/inc/widgets/class-fusion-widget-menu.php:190
@@ -8943,8 +8982,8 @@ msgid "Applied"
 msgstr ""
 
 #: includes/lib/inc/class-fusion-patcher-admin-screen.php:362
-#: includes/lib/inc/fusion-app/helpers.php:703
-#: includes/lib/inc/fusion-app/helpers.php:738
+#: includes/lib/inc/fusion-app/helpers.php:706
+#: includes/lib/inc/fusion-app/helpers.php:741
 msgid "Apply"
 msgstr ""
 
@@ -9400,7 +9439,7 @@ msgstr "Lien & Zoom"
 
 # @ Avada
 #: includes/lib/inc/class-fusion-settings.php:496
-#: includes/lib/inc/fusion-app/helpers.php:737
+#: includes/lib/inc/fusion-app/helpers.php:740
 #: includes/metaboxes/tabs/tab_portfolio_post.php:185
 #: includes/metaboxes/tabs/tab_post.php:110 includes/options/extra.php:649
 msgid "Link"
@@ -9585,7 +9624,7 @@ msgstr "Catégories : %s"
 #. translators: The tags list.
 #. Translators: List of tags.
 #: includes/lib/inc/functions.php:444
-#: includes/lib/inc/fusion-app/helpers.php:645
+#: includes/lib/inc/fusion-app/helpers.php:648
 msgid "Tags: %s"
 msgstr "Mots-clés : %s"
 
@@ -10338,8 +10377,8 @@ msgstr "Saisissez un nom..."
 
 #: includes/lib/inc/fusion-app/helpers.php:298
 #: includes/lib/inc/fusion-app/helpers.php:432
-#: includes/lib/inc/fusion-app/helpers.php:575
-#: includes/lib/inc/fusion-app/helpers.php:710
+#: includes/lib/inc/fusion-app/helpers.php:578
+#: includes/lib/inc/fusion-app/helpers.php:713
 #: includes/metaboxes/tabs/tab_off_canvas_general.php:268
 msgid "Column"
 msgstr "Colonne"
@@ -10366,12 +10405,12 @@ msgid "Save column"
 msgstr "Sauvegarder la colonne"
 
 #: includes/lib/inc/fusion-app/helpers.php:304
-#: includes/lib/inc/fusion-app/helpers.php:713
+#: includes/lib/inc/fusion-app/helpers.php:716
 msgid "Delete column"
 msgstr "Supprimer la colonne"
 
 #: includes/lib/inc/fusion-app/helpers.php:305
-#: includes/lib/inc/fusion-app/helpers.php:716
+#: includes/lib/inc/fusion-app/helpers.php:719
 msgid "Delete row"
 msgstr "Supprimer la rangée"
 
@@ -10858,7 +10897,7 @@ msgid "Table Options"
 msgstr "Options du Tableau"
 
 #: includes/lib/inc/fusion-app/helpers.php:438
-#: includes/lib/inc/fusion-app/helpers.php:761
+#: includes/lib/inc/fusion-app/helpers.php:764
 msgid "Table"
 msgstr "Tableau"
 
@@ -11098,27 +11137,36 @@ msgstr ""
 
 #. translators: %s - The number of the step.
 #: includes/lib/inc/fusion-app/helpers.php:497
-#: includes/lib/inc/fusion-app/helpers.php:499
+#: includes/lib/inc/fusion-app/helpers.php:502
 msgid "Step %s"
 msgid_plural "Step %s"
 msgstr[0] ""
 msgstr[1] ""
 
+#: includes/lib/inc/fusion-app/helpers.php:498
+msgid "Form progress"
+msgstr ""
+
+#. translators: 1: The current step, 2: The number of steps.
 #: includes/lib/inc/fusion-app/helpers.php:500
+msgid "Step %1$s of %2$s"
+msgstr ""
+
+#: includes/lib/inc/fusion-app/helpers.php:503
 msgid "Special"
 msgstr "Spécial"
 
-#: includes/lib/inc/fusion-app/helpers.php:501
+#: includes/lib/inc/fusion-app/helpers.php:504
 msgid "Special Items"
 msgstr "Eléments spéciaux"
 
-#: includes/lib/inc/fusion-app/helpers.php:502
+#: includes/lib/inc/fusion-app/helpers.php:505
 msgid ""
 "The form step item allows you to break your form into several steps. Simply "
 "insert it onto the form, and form steps will show on the frontend."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:503
+#: includes/lib/inc/fusion-app/helpers.php:506
 msgid ""
 "The next page item allows you to break your page into several pages. Simply "
 "insert it onto the page, and automatic pagination will show on the frontend."
@@ -11127,7 +11175,7 @@ msgstr ""
 "pages. Il suffit de l'insérer sur la page, et la pagination automatique "
 "s'affichera sur le frontend."
 
-#: includes/lib/inc/fusion-app/helpers.php:504
+#: includes/lib/inc/fusion-app/helpers.php:507
 msgid ""
 "The checkout form items allows you to add opening and closing WooCommerce "
 "checkout form tags."
@@ -11135,92 +11183,92 @@ msgstr ""
 "Les éléments du formulaire de caisse vous permettent d'ajouter des balises "
 "d'ouverture et de fermeture du formulaire de caisse de WooCommerce."
 
-#: includes/lib/inc/fusion-app/helpers.php:505
+#: includes/lib/inc/fusion-app/helpers.php:508
 msgid "Select Link"
 msgstr "Sélectionnez le lien"
 
-#: includes/lib/inc/fusion-app/helpers.php:506
+#: includes/lib/inc/fusion-app/helpers.php:509
 msgid "Color palette options"
 msgstr "Options de palette de couleurs"
 
-#: includes/lib/inc/fusion-app/helpers.php:509
+#: includes/lib/inc/fusion-app/helpers.php:512
 msgid "Legend Value Text Color"
 msgstr "Couleur du texte de la légende"
 
-#: includes/lib/inc/fusion-app/helpers.php:510
+#: includes/lib/inc/fusion-app/helpers.php:513
 msgid "Legend Label"
 msgstr "Étiquette de légende"
 
-#: includes/lib/inc/fusion-app/helpers.php:511
+#: includes/lib/inc/fusion-app/helpers.php:514
 msgid "X Axis Label"
 msgstr "Libellé de l'axe X"
 
 #. translators: Toggle column width option.
-#: includes/lib/inc/fusion-app/helpers.php:513
+#: includes/lib/inc/fusion-app/helpers.php:516
 msgid "Use Custom Width"
 msgstr "Utiliser la largeur personnalisée"
 
-#: includes/lib/inc/fusion-app/helpers.php:514
+#: includes/lib/inc/fusion-app/helpers.php:517
 msgid "Use Preset Sizes"
 msgstr "Utiliser les tailles prédéfinies"
 
 #. translators: Search type.
-#: includes/lib/inc/fusion-app/helpers.php:516
+#: includes/lib/inc/fusion-app/helpers.php:519
 msgid "Search %s"
 msgstr "Rechercher %s"
 
-#: includes/lib/inc/fusion-app/helpers.php:517
+#: includes/lib/inc/fusion-app/helpers.php:520
 msgid "Chart Background Color"
 msgstr "Couleur de fond du graphique"
 
 #. translators: Default value description & value.
-#: includes/lib/inc/fusion-app/helpers.php:519
+#: includes/lib/inc/fusion-app/helpers.php:522
 msgid "Controls the background of the chart. %s"
 msgstr "Contrôle l'arrière-plan du graphique. %s"
 
-#: includes/lib/inc/fusion-app/helpers.php:520
+#: includes/lib/inc/fusion-app/helpers.php:523
 msgid "Chart Axis Text Color"
 msgstr "Couleur du texte de l'axe des graphiques"
 
 #. translators: Default value description & value.
-#: includes/lib/inc/fusion-app/helpers.php:522
+#: includes/lib/inc/fusion-app/helpers.php:525
 msgid "Controls the text color of the x-axis and y-axis. %s"
 msgstr "Contrôle la couleur du texte des axes x et y. %s"
 
-#: includes/lib/inc/fusion-app/helpers.php:523
+#: includes/lib/inc/fusion-app/helpers.php:526
 msgid "Chart Gridline Color"
 msgstr "Couleur du quadrillage"
 
 #. translators: Default value description & value.
-#: includes/lib/inc/fusion-app/helpers.php:525
+#: includes/lib/inc/fusion-app/helpers.php:528
 msgid "Controls the color of the chart background grid lines and values. %s"
 msgstr ""
 "Contrôle la couleur des lignes et des valeurs de la grille d'arrière-plan du "
 "graphique. %s"
 
-#: includes/lib/inc/fusion-app/helpers.php:526
+#: includes/lib/inc/fusion-app/helpers.php:529
 msgid "Chart Padding Options"
 msgstr "Options de remplissage de graphique"
 
-#: includes/lib/inc/fusion-app/helpers.php:527
+#: includes/lib/inc/fusion-app/helpers.php:530
 msgid "Controls the top/right/bottom/left padding of the chart."
 msgstr ""
 "Contrôle les marges interieures haut/droit/bas/gauche de la zone de "
 "graphique."
 
-#: includes/lib/inc/fusion-app/helpers.php:528
+#: includes/lib/inc/fusion-app/helpers.php:531
 msgid "Chart Options"
 msgstr "Options du graphique"
 
-#: includes/lib/inc/fusion-app/helpers.php:529
+#: includes/lib/inc/fusion-app/helpers.php:532
 msgid "Chart Data"
 msgstr "Données de Tableau"
 
-#: includes/lib/inc/fusion-app/helpers.php:531
+#: includes/lib/inc/fusion-app/helpers.php:534
 msgid "Set chart border size in pixels."
 msgstr "Définir la taille de la bordure graphique en pixels."
 
-#: includes/lib/inc/fusion-app/helpers.php:532
+#: includes/lib/inc/fusion-app/helpers.php:535
 msgid ""
 "Visually create your chart data below, add or remove data sets and their "
 "styling"
@@ -11228,11 +11276,11 @@ msgstr ""
 "Créez visuellement les données de votre graphique ci-dessous, ajoutez ou "
 "supprimez les données et leur style"
 
-#: includes/lib/inc/fusion-app/helpers.php:533
+#: includes/lib/inc/fusion-app/helpers.php:536
 msgid "Visually create your chart data below"
 msgstr "Créez visuellement les données de votre graphique ci-dessous"
 
-#: includes/lib/inc/fusion-app/helpers.php:534
+#: includes/lib/inc/fusion-app/helpers.php:537
 msgid ""
 "<strong>IMPORTANT NOTE:</strong> If you are using a <strong>Bar</strong> or "
 "<strong>Horizontal Bar Chart</strong>, the table interface below and "
@@ -11246,63 +11294,63 @@ msgstr ""
 "données ajoutés. Cette configuration est nécessaire afin d'assurer une "
 "flexibilité maximale pour votre style graphique."
 
-#: includes/lib/inc/fusion-app/helpers.php:535
+#: includes/lib/inc/fusion-app/helpers.php:538
 msgid "+ Add Value Column"
 msgstr "+ Ajouter une colonne de valeur"
 
-#: includes/lib/inc/fusion-app/helpers.php:536
+#: includes/lib/inc/fusion-app/helpers.php:539
 msgid "+ Add Data Set"
 msgstr "+ Un ensemble de données"
 
-#: includes/lib/inc/fusion-app/helpers.php:537
+#: includes/lib/inc/fusion-app/helpers.php:540
 msgid "Data Set"
 msgstr "Ensemble de données"
 
-#: includes/lib/inc/fusion-app/helpers.php:538
+#: includes/lib/inc/fusion-app/helpers.php:541
 msgid "Data Set Styling"
 msgstr "Style de données"
 
-#: includes/lib/inc/fusion-app/helpers.php:539
+#: includes/lib/inc/fusion-app/helpers.php:542
 msgid "Value Set Styling"
 msgstr "Valeur du style de données"
 
-#: includes/lib/inc/fusion-app/helpers.php:540
+#: includes/lib/inc/fusion-app/helpers.php:543
 msgid "Build your chart data visually"
 msgstr "Construisez visuellement les données de votre graphique"
 
-#: includes/lib/inc/fusion-app/helpers.php:541
+#: includes/lib/inc/fusion-app/helpers.php:544
 msgid "Edit Chart Data Table"
 msgstr "Modifier le tableau de données du graphique"
 
-#: includes/lib/inc/fusion-app/helpers.php:542
+#: includes/lib/inc/fusion-app/helpers.php:545
 msgid "Registration confirmation will be emailed to you."
 msgstr "La confirmation d'inscription vous sera envoyée par e-mail."
 
-#: includes/lib/inc/fusion-app/helpers.php:543
+#: includes/lib/inc/fusion-app/helpers.php:546
 msgid "Are you sure you want to remove global property?"
 msgstr "Êtes-vous sûr de vouloir supprimer la propriété globale?"
 
-#: includes/lib/inc/fusion-app/helpers.php:544
+#: includes/lib/inc/fusion-app/helpers.php:547
 msgid "Remove Global?"
 msgstr "Supprimer Global?"
 
-#: includes/lib/inc/fusion-app/helpers.php:545
+#: includes/lib/inc/fusion-app/helpers.php:548
 msgid "Removed Global Status"
 msgstr "Statut global supprimé"
 
-#: includes/lib/inc/fusion-app/helpers.php:546
+#: includes/lib/inc/fusion-app/helpers.php:549
 msgid "Draft container."
 msgstr "Conteneur de traite."
 
-#: includes/lib/inc/fusion-app/helpers.php:547
+#: includes/lib/inc/fusion-app/helpers.php:550
 msgid "Scheduled container."
 msgstr "Conteneur programmé."
 
-#: includes/lib/inc/fusion-app/helpers.php:548
+#: includes/lib/inc/fusion-app/helpers.php:551
 msgid "Click to remove sheduling."
 msgstr "Cliquez pour enlever sheduling."
 
-#: includes/lib/inc/fusion-app/helpers.php:549
+#: includes/lib/inc/fusion-app/helpers.php:552
 msgid ""
 "Are you sure you want to remove sheduling? This will set the container to be "
 "a normally published element."
@@ -11310,50 +11358,50 @@ msgstr ""
 "Tu es sûr e de vouloir enlever sheduling ? Cela définira le conteneur pour "
 "être un élément normalement publié."
 
-#: includes/lib/inc/fusion-app/helpers.php:550
+#: includes/lib/inc/fusion-app/helpers.php:553
 msgid "Container published."
 msgstr "Le conteneur a été publié."
 
-#: includes/lib/inc/fusion-app/helpers.php:553
+#: includes/lib/inc/fusion-app/helpers.php:556
 msgid "Watch Our Get Started Video"
 msgstr "Regardez notre vidéo de démarrage"
 
-#: includes/lib/inc/fusion-app/helpers.php:554
+#: includes/lib/inc/fusion-app/helpers.php:557
 msgid "Do you need a helping hand? Let us guide you."
 msgstr "Avez-vous besoin d'un coup de main? Laissez-nous vous guider."
 
-#: includes/lib/inc/fusion-app/helpers.php:555
+#: includes/lib/inc/fusion-app/helpers.php:558
 msgid "Watch The Video"
 msgstr "Voir la vidéo"
 
-#: includes/lib/inc/fusion-app/helpers.php:556
+#: includes/lib/inc/fusion-app/helpers.php:559
 msgid "Avada Builder Docs"
 msgstr "Avada Builder Docs"
 
-#: includes/lib/inc/fusion-app/helpers.php:557
+#: includes/lib/inc/fusion-app/helpers.php:560
 msgid "Videos not for you? That's ok! We have you covered."
 msgstr "Les vidéos pas pour toi ? C'est d'accord! Nous vous avons couvert."
 
-#: includes/lib/inc/fusion-app/helpers.php:558
+#: includes/lib/inc/fusion-app/helpers.php:561
 msgid "Toggle Description"
 msgstr "Description du bouton"
 
-#: includes/lib/inc/fusion-app/helpers.php:559
+#: includes/lib/inc/fusion-app/helpers.php:562
 msgid "Toggle Responsive Options"
 msgstr "Options réactives de bascule"
 
-#: includes/lib/inc/fusion-app/helpers.php:560
+#: includes/lib/inc/fusion-app/helpers.php:563
 msgid "Toggle State Options"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:561
+#: includes/lib/inc/fusion-app/helpers.php:564
 #: includes/metaboxes/metaboxes.php:2367
 #: includes/metaboxes/tabs/tab_off_canvas_general.php:43
 msgid "Default State"
 msgstr ""
 
 # @ Avada
-#: includes/lib/inc/fusion-app/helpers.php:562
+#: includes/lib/inc/fusion-app/helpers.php:565
 #: includes/lib/inc/redux/custom-fields/spacing/field_spacing.php:108
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/border/field_border.php:141
 #: includes/lib/inc/widgets/class-fusion-widget-social-links.php:617
@@ -11371,7 +11419,7 @@ msgstr ""
 msgid "Top"
 msgstr "Haut"
 
-#: includes/lib/inc/fusion-app/helpers.php:563
+#: includes/lib/inc/fusion-app/helpers.php:566
 #: includes/lib/inc/redux/custom-fields/spacing/field_spacing.php:122
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/border/field_border.php:155
 #: includes/lib/inc/widgets/class-fusion-widget-social-links.php:619
@@ -11388,153 +11436,153 @@ msgstr "Haut"
 msgid "Bottom"
 msgstr "Bas"
 
-#: includes/lib/inc/fusion-app/helpers.php:566
+#: includes/lib/inc/fusion-app/helpers.php:569
 #: includes/lib/inc/redux/custom-fields/dimensions/field_dimensions.php:84
 #: includes/metaboxes/tabs/tab_off_canvas_general.php:127
 #: includes/metaboxes/tabs/tab_off_canvas_general.php:231
 msgid "Height"
 msgstr "Hauteur"
 
-#: includes/lib/inc/fusion-app/helpers.php:567
+#: includes/lib/inc/fusion-app/helpers.php:570
 #: includes/lib/inc/redux/custom-fields/dimensions/field_dimensions.php:71
 #: includes/metaboxes/tabs/tab_off_canvas_general.php:113
 msgid "Width"
 msgstr "Largeur"
 
-#: includes/lib/inc/fusion-app/helpers.php:568
+#: includes/lib/inc/fusion-app/helpers.php:571
 msgid "Top/Left"
 msgstr "Haut/Gauche"
 
-#: includes/lib/inc/fusion-app/helpers.php:569
+#: includes/lib/inc/fusion-app/helpers.php:572
 msgid "Top/Right"
 msgstr "Haut/Droite"
 
-#: includes/lib/inc/fusion-app/helpers.php:570
+#: includes/lib/inc/fusion-app/helpers.php:573
 msgid "Bot/Left"
 msgstr "Bas/Gauche"
 
-#: includes/lib/inc/fusion-app/helpers.php:571
+#: includes/lib/inc/fusion-app/helpers.php:574
 msgid "Bot/Right"
 msgstr "Bas/Droite"
 
-#: includes/lib/inc/fusion-app/helpers.php:573
+#: includes/lib/inc/fusion-app/helpers.php:576
 #: includes/options/lightbox.php:621
 msgid "Horizontal"
 msgstr "Horizontal"
 
-#: includes/lib/inc/fusion-app/helpers.php:574
+#: includes/lib/inc/fusion-app/helpers.php:577
 #: includes/options/lightbox.php:622
 msgid "Vertical"
 msgstr "Vertical"
 
-#: includes/lib/inc/fusion-app/helpers.php:576
-#: includes/lib/inc/fusion-app/helpers.php:752
+#: includes/lib/inc/fusion-app/helpers.php:579
+#: includes/lib/inc/fusion-app/helpers.php:755
 #: includes/metaboxes/tabs/tab_off_canvas_general.php:269
 msgid "Row"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:577
+#: includes/lib/inc/fusion-app/helpers.php:580
 msgid "Confirm"
 msgstr "Valider"
 
-#: includes/lib/inc/fusion-app/helpers.php:578
+#: includes/lib/inc/fusion-app/helpers.php:581
 msgid "Unsaved Changes"
 msgstr "Modifications non enregistrées"
 
-#: includes/lib/inc/fusion-app/helpers.php:579
+#: includes/lib/inc/fusion-app/helpers.php:582
 msgid "Your changes will be lost, do you want to save changes before leaving?"
 msgstr ""
 "Vos modifications seront perdues, voulez-vous enregistrer les changements "
 "avant de partir ?"
 
-#: includes/lib/inc/fusion-app/helpers.php:580
+#: includes/lib/inc/fusion-app/helpers.php:583
 msgid "Reset"
 msgstr "Réinitialiser"
 
-#: includes/lib/inc/fusion-app/helpers.php:581
+#: includes/lib/inc/fusion-app/helpers.php:584
 msgid "Reset to Defaults"
 msgstr "Réinitialiser les paramètres par défaut"
 
-#: includes/lib/inc/fusion-app/helpers.php:582
+#: includes/lib/inc/fusion-app/helpers.php:585
 msgid "Are you sure you want to reset this element's options to default?"
 msgstr ""
 "Etes-vous sûr que vous voulez réinitialer les options de cet élément par "
 "défaut ?"
 
-#: includes/lib/inc/fusion-app/helpers.php:583
+#: includes/lib/inc/fusion-app/helpers.php:586
 msgid "Are you sure you want to delete this element?"
 msgstr "Etes-vous sûr de vouloir supprimer cet élément?"
 
-#: includes/lib/inc/fusion-app/helpers.php:584
+#: includes/lib/inc/fusion-app/helpers.php:587
 msgid "I Agree"
 msgstr "J’accepte"
 
-#: includes/lib/inc/fusion-app/helpers.php:585
+#: includes/lib/inc/fusion-app/helpers.php:588
 msgid "Are You Sure?"
 msgstr "Êtes-vous sûr ?"
 
-#: includes/lib/inc/fusion-app/helpers.php:586
+#: includes/lib/inc/fusion-app/helpers.php:589
 msgid "I'm sure"
 msgstr "Je suis sûr"
 
-#: includes/lib/inc/fusion-app/helpers.php:587
+#: includes/lib/inc/fusion-app/helpers.php:590
 msgid "Ok"
 msgstr "Ok"
 
-#: includes/lib/inc/fusion-app/helpers.php:588
+#: includes/lib/inc/fusion-app/helpers.php:591
 msgid "Import Prebuilt Website Page"
 msgstr "Importez un modèle de page"
 
-#: includes/lib/inc/fusion-app/helpers.php:589
+#: includes/lib/inc/fusion-app/helpers.php:592
 msgid "Import Prebuilt Website Layout"
 msgstr "Importez un modèle de mise en page de site"
 
-#: includes/lib/inc/fusion-app/helpers.php:590
+#: includes/lib/inc/fusion-app/helpers.php:593
 msgid "Extended options"
 msgstr "Options avancées"
 
-#: includes/lib/inc/fusion-app/helpers.php:591
+#: includes/lib/inc/fusion-app/helpers.php:594
 msgid "Align text"
 msgstr "Aligner le texte"
 
-#: includes/lib/inc/fusion-app/helpers.php:592
+#: includes/lib/inc/fusion-app/helpers.php:595
 msgid "Align left"
 msgstr "Aligner à gauche"
 
-#: includes/lib/inc/fusion-app/helpers.php:593
+#: includes/lib/inc/fusion-app/helpers.php:596
 msgid "Align center"
 msgstr "Aligner au centre"
 
-#: includes/lib/inc/fusion-app/helpers.php:594
+#: includes/lib/inc/fusion-app/helpers.php:597
 msgid "Align right"
 msgstr "Aligner à droite"
 
-#: includes/lib/inc/fusion-app/helpers.php:595
+#: includes/lib/inc/fusion-app/helpers.php:598
 msgid "Justify"
 msgstr "Justifier"
 
-#: includes/lib/inc/fusion-app/helpers.php:596
+#: includes/lib/inc/fusion-app/helpers.php:599
 msgid "Indent"
 msgstr "Retrait"
 
-#: includes/lib/inc/fusion-app/helpers.php:597
+#: includes/lib/inc/fusion-app/helpers.php:600
 msgid "Outdent"
 msgstr "Retrait vers l'extérieur"
 
-#: includes/lib/inc/fusion-app/helpers.php:598
+#: includes/lib/inc/fusion-app/helpers.php:601
 msgid "Accept"
 msgstr "Accepter"
 
-#: includes/lib/inc/fusion-app/helpers.php:601
+#: includes/lib/inc/fusion-app/helpers.php:604
 msgid "Family"
 msgstr "Famille"
 
-#: includes/lib/inc/fusion-app/helpers.php:602
+#: includes/lib/inc/fusion-app/helpers.php:605
 msgid "Tag"
 msgstr "Tag"
 
 # @ Avada
-#: includes/lib/inc/fusion-app/helpers.php:603
+#: includes/lib/inc/fusion-app/helpers.php:606
 #: includes/lib/inc/fusion-app/templates/options/typography.php:171
 #: includes/lib/inc/fusion-app/templates/typography-set.php:111
 #: includes/lib/inc/redux/custom-fields/typography/field_typography.php:233
@@ -11542,7 +11590,7 @@ msgstr "Tag"
 msgid "Font Size"
 msgstr "Taille de la police"
 
-#: includes/lib/inc/fusion-app/helpers.php:604
+#: includes/lib/inc/fusion-app/helpers.php:607
 #: includes/lib/inc/fusion-app/templates/options/typography.php:172
 #: includes/lib/inc/fusion-app/templates/typography-set.php:112
 #: includes/lib/inc/redux/custom-fields/typography/field_typography.php:234
@@ -11550,7 +11598,7 @@ msgstr "Taille de la police"
 msgid "Line Height"
 msgstr "Hauteur de ligne"
 
-#: includes/lib/inc/fusion-app/helpers.php:605
+#: includes/lib/inc/fusion-app/helpers.php:608
 #: includes/lib/inc/fusion-app/templates/options/typography.php:173
 #: includes/lib/inc/fusion-app/templates/typography-set.php:113
 #: includes/lib/inc/redux/custom-fields/typography/field_typography.php:235
@@ -11558,25 +11606,25 @@ msgstr "Hauteur de ligne"
 msgid "Letter Spacing"
 msgstr "Espacement des lettres"
 
-#: includes/lib/inc/fusion-app/helpers.php:608
+#: includes/lib/inc/fusion-app/helpers.php:611
 msgid "Font color"
 msgstr "Couleur de la police"
 
-#: includes/lib/inc/fusion-app/helpers.php:609
+#: includes/lib/inc/fusion-app/helpers.php:612
 msgid "Edit Inline Element"
 msgstr "Modifier l'élément en ligne"
 
-#: includes/lib/inc/fusion-app/helpers.php:610
+#: includes/lib/inc/fusion-app/helpers.php:613
 msgid "Remove Inline Element"
 msgstr "Supprimer l'élément en ligne"
 
-#: includes/lib/inc/fusion-app/helpers.php:611
+#: includes/lib/inc/fusion-app/helpers.php:614
 msgid "Delete All"
 msgstr "Tout supprimer"
 
 # @ bbpress
 # @ Avada
-#: includes/lib/inc/fusion-app/helpers.php:612
+#: includes/lib/inc/fusion-app/helpers.php:615
 #: includes/lib/inc/fusion-app/templates/options/import.php:94
 #: includes/lib/inc/redux/extensions/repeater/repeater/field_repeater.php:187
 #: includes/lib/inc/redux/extensions/repeater/repeater/field_repeater.php:230
@@ -11586,11 +11634,11 @@ msgstr "Tout supprimer"
 msgid "Delete"
 msgstr "SUPPRIMER"
 
-#: includes/lib/inc/fusion-app/helpers.php:613
+#: includes/lib/inc/fusion-app/helpers.php:616
 msgid "Preview Mode"
 msgstr "Mode aperçu"
 
-#: includes/lib/inc/fusion-app/helpers.php:614
+#: includes/lib/inc/fusion-app/helpers.php:617
 msgid ""
 "Please beware that editing options are limited on this mode. All open "
 "dialogs and panels will be closed."
@@ -11598,73 +11646,73 @@ msgstr ""
 "Attention, les options d'édition sont limitées sur ce mode. Tous les "
 "dialogues et panneaux ouverts seront fermés."
 
-#: includes/lib/inc/fusion-app/helpers.php:615
+#: includes/lib/inc/fusion-app/helpers.php:618
 msgid "Multiple Dialogs"
 msgstr "Dialogues multiples"
 
-#: includes/lib/inc/fusion-app/helpers.php:616
+#: includes/lib/inc/fusion-app/helpers.php:619
 msgid "Please close other open dialogs first to use this option."
 msgstr ""
 "S'il vous plaît fermer d'autres dialogues ouverts d'abord pour utiliser "
 "cette option."
 
-#: includes/lib/inc/fusion-app/helpers.php:617
+#: includes/lib/inc/fusion-app/helpers.php:620
 msgid "Widget"
 msgstr "Widget"
 
-#: includes/lib/inc/fusion-app/helpers.php:618
+#: includes/lib/inc/fusion-app/helpers.php:621
 msgid "No widget selected. Edit to select widget type."
 msgstr ""
 "Aucun widget sélectionné. Modifier pour sélectionner le type de widget."
 
 #. translators: Add unknown element type.
-#: includes/lib/inc/fusion-app/helpers.php:621
+#: includes/lib/inc/fusion-app/helpers.php:624
 #: includes/lib/inc/redux/framework/FusionReduxCore/inc/fields/slides/field_slides.php:244
 msgid "Add %s"
 msgstr "Ajouter %s"
 
-#: includes/lib/inc/fusion-app/helpers.php:622
+#: includes/lib/inc/fusion-app/helpers.php:625
 #: includes/metaboxes/options/options_slide.php:297
 msgid "Link Options"
 msgstr "Options de lien"
 
-#: includes/lib/inc/fusion-app/helpers.php:623
+#: includes/lib/inc/fusion-app/helpers.php:626
 msgid "Open Link in New Tab"
 msgstr "Ouvrir le lien dans nouvel onglet"
 
-#: includes/lib/inc/fusion-app/helpers.php:624
+#: includes/lib/inc/fusion-app/helpers.php:627
 msgid "Clear"
 msgstr "Vider"
 
-#: includes/lib/inc/fusion-app/helpers.php:625
+#: includes/lib/inc/fusion-app/helpers.php:628
 msgid "Remove formatting"
 msgstr "Supprimer le formatage"
 
-#: includes/lib/inc/fusion-app/helpers.php:626
+#: includes/lib/inc/fusion-app/helpers.php:629
 msgid "Please add a gallery image here."
 msgstr "S'il vous plaît ajouter une gallérie d'images ici."
 
-#: includes/lib/inc/fusion-app/helpers.php:627
+#: includes/lib/inc/fusion-app/helpers.php:630
 msgid "Please select a slider for it to display here."
 msgstr "S'il vous plaît sélectionnez un diaporama pour qu'il s'affiche ici."
 
-#: includes/lib/inc/fusion-app/helpers.php:628
+#: includes/lib/inc/fusion-app/helpers.php:631
 msgid "Please select a form for it to display here."
 msgstr "S'il vous plaît sélectionnez un formulaire pour qu'il s'affiche ici."
 
-#: includes/lib/inc/fusion-app/helpers.php:629
+#: includes/lib/inc/fusion-app/helpers.php:632
 msgid "Please add a video here."
 msgstr "S'il vous plaît ajouter une vidéo ici."
 
-#: includes/lib/inc/fusion-app/helpers.php:630
+#: includes/lib/inc/fusion-app/helpers.php:633
 msgid "Search Results"
 msgstr "Résultats de la recherche"
 
-#: includes/lib/inc/fusion-app/helpers.php:631
+#: includes/lib/inc/fusion-app/helpers.php:634
 msgid "Page Save Incomplete"
 msgstr "Enregistrement de page incomplet"
 
-#: includes/lib/inc/fusion-app/helpers.php:632
+#: includes/lib/inc/fusion-app/helpers.php:635
 msgid ""
 "Not all content has saved correctly. Click ok to return to the page editor "
 "and try again."
@@ -11672,11 +11720,11 @@ msgstr ""
 "Tous les contenus n'ont pas été enregistrés correctement. Cliquez sur ok "
 "pour revenir à l'éditeur de page et essayer à nouveau."
 
-#: includes/lib/inc/fusion-app/helpers.php:633
+#: includes/lib/inc/fusion-app/helpers.php:636
 msgid "Page Save Failed"
 msgstr "Enregistrement de page à échoué"
 
-#: includes/lib/inc/fusion-app/helpers.php:634
+#: includes/lib/inc/fusion-app/helpers.php:637
 msgid ""
 "Security nonce check failed.  Attempts to reconnect were also unsuccessful.  "
 "Please ensure WordPress Heartbeat is not disabled."
@@ -11684,19 +11732,19 @@ msgstr ""
 "Vérification de sécurité échouée.  Les tentatives de reconnexion ont "
 "également échouées.  Veuillez vous assurer que WordPress n'est pas désactivé."
 
-#: includes/lib/inc/fusion-app/helpers.php:635
+#: includes/lib/inc/fusion-app/helpers.php:638
 msgid "Layout cleared."
 msgstr "Mise en page vidée."
 
-#: includes/lib/inc/fusion-app/helpers.php:637
+#: includes/lib/inc/fusion-app/helpers.php:640
 msgid "Enter value"
 msgstr "Saisir valeur"
 
-#: includes/lib/inc/fusion-app/helpers.php:638
+#: includes/lib/inc/fusion-app/helpers.php:641
 msgid "Import Failed"
 msgstr "L'importation a échouée"
 
-#: includes/lib/inc/fusion-app/helpers.php:639
+#: includes/lib/inc/fusion-app/helpers.php:642
 msgid ""
 "Please check that the file selected is valid JSON. Click ok to return to the "
 "page editor and try again."
@@ -11704,15 +11752,15 @@ msgstr ""
 "Veuillez vérifier que le fichier sélectionné est un JSON valide. Cliquez sur "
 "ok pour revenir à l'éditeur de page et essayer à nouveau."
 
-#: includes/lib/inc/fusion-app/helpers.php:640
+#: includes/lib/inc/fusion-app/helpers.php:643
 msgid "Saved"
 msgstr "Enregistré"
 
-#: includes/lib/inc/fusion-app/helpers.php:641
+#: includes/lib/inc/fusion-app/helpers.php:644
 msgid "As global"
 msgstr "En tant que global"
 
-#: includes/lib/inc/fusion-app/helpers.php:642
+#: includes/lib/inc/fusion-app/helpers.php:645
 msgid ""
 "This action will redirect you to the front-end builder. All unsaved changes "
 "will be lost. Are you sure?"
@@ -11720,7 +11768,7 @@ msgstr ""
 "Cette action vous redirigera vers le Builder sur front-end. Tous les "
 "changements non enregistrés seront perdus. Etes-vous certain ?"
 
-#: includes/lib/inc/fusion-app/helpers.php:643
+#: includes/lib/inc/fusion-app/helpers.php:646
 msgid ""
 "Duplicate Slider Revolution detected.  Duplicate sliders will not be "
 "rendered whilst in the live editor."
@@ -11728,347 +11776,347 @@ msgstr ""
 "Duplication Slider Revolution détecté.  Les diaporama dupliqués ne seront "
 "pas rendus dans l'éditeur en direct."
 
-#: includes/lib/inc/fusion-app/helpers.php:646
+#: includes/lib/inc/fusion-app/helpers.php:649
 msgid "Other"
 msgstr "Autre"
 
-#: includes/lib/inc/fusion-app/helpers.php:647
+#: includes/lib/inc/fusion-app/helpers.php:650
 msgid "Dynamic Data"
 msgstr "Données dynamiques"
 
-#: includes/lib/inc/fusion-app/helpers.php:648
+#: includes/lib/inc/fusion-app/helpers.php:651
 msgid "Select Dynamic Data"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:649
+#: includes/lib/inc/fusion-app/helpers.php:652
 msgid "Custom Font(s)"
 msgstr "Police personnalisée(s)"
 
-#: includes/lib/inc/fusion-app/helpers.php:650
+#: includes/lib/inc/fusion-app/helpers.php:653
 #: includes/metaboxes/metaboxes.php:1796 includes/metaboxes/metaboxes.php:2172
 msgid "Add New"
 msgstr "Ajouter un nouveau"
 
-#: includes/lib/inc/fusion-app/helpers.php:651
+#: includes/lib/inc/fusion-app/helpers.php:654
 #: includes/lib/inc/redux/extensions/repeater/repeater/field_repeater.php:252
 msgid "Add"
 msgstr "Ajouter"
 
-#: includes/lib/inc/fusion-app/helpers.php:652
+#: includes/lib/inc/fusion-app/helpers.php:655
 msgid "Separate with Commas"
 msgstr "Séparé avec Commas"
 
 # @ Avada
-#: includes/lib/inc/fusion-app/helpers.php:655 includes/options/blog.php:804
+#: includes/lib/inc/fusion-app/helpers.php:658 includes/options/blog.php:804
 msgid "Post Title"
 msgstr "Titre de l'article"
 
-#: includes/lib/inc/fusion-app/helpers.php:656
+#: includes/lib/inc/fusion-app/helpers.php:659
 msgid "Previous Post Title"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:657
+#: includes/lib/inc/fusion-app/helpers.php:660
 msgid "Next Post Title"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:661
+#: includes/lib/inc/fusion-app/helpers.php:664
 msgid "Related products"
 msgstr "Produits similaires"
 
-#: includes/lib/inc/fusion-app/helpers.php:662
+#: includes/lib/inc/fusion-app/helpers.php:665
 msgid "You may also like&hellip;"
 msgstr "Vous pourriez aussi aimer&hellip;"
 
-#: includes/lib/inc/fusion-app/helpers.php:663
+#: includes/lib/inc/fusion-app/helpers.php:666
 msgid "You may be interested in&hellip;"
 msgstr "Vous serez peut-être intéressé par&hellip;"
 
 # @ Avada
-#: includes/lib/inc/fusion-app/helpers.php:664
+#: includes/lib/inc/fusion-app/helpers.php:667
 #: includes/options/portfolio.php:649
 msgid "Project Details"
 msgstr "Détails du projet"
 
-#: includes/lib/inc/fusion-app/helpers.php:666
+#: includes/lib/inc/fusion-app/helpers.php:669
 msgid "Edit Layout Section"
 msgstr "Modifier la section de mise en page"
 
-#: includes/lib/inc/fusion-app/helpers.php:667
+#: includes/lib/inc/fusion-app/helpers.php:670
 msgid "Edit Content Layout Section"
 msgstr "Modifier la section mise en page du contenu"
 
-#: includes/lib/inc/fusion-app/helpers.php:668
+#: includes/lib/inc/fusion-app/helpers.php:671
 msgid "Edit Footer Layout Section"
 msgstr "Modifier la section de mise en page de Footer"
 
-#: includes/lib/inc/fusion-app/helpers.php:669
+#: includes/lib/inc/fusion-app/helpers.php:672
 msgid "Edit Header Layout Section"
 msgstr "Modifier la section Disposition de l’en-tête"
 
-#: includes/lib/inc/fusion-app/helpers.php:670
+#: includes/lib/inc/fusion-app/helpers.php:673
 msgid "Set dynamic data to update preview source."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:671
+#: includes/lib/inc/fusion-app/helpers.php:674
 msgid "Avada Builder Library"
 msgstr "Bibliothèque du constructeur Avada"
 
 # @ Avada
-#: includes/lib/inc/fusion-app/helpers.php:675
+#: includes/lib/inc/fusion-app/helpers.php:678
 #: includes/options/background.php:27 includes/options/menu.php:187
 msgid "Background"
 msgstr "Arrière-plan"
 
-#: includes/lib/inc/fusion-app/helpers.php:677
+#: includes/lib/inc/fusion-app/helpers.php:680
 msgid "Only numbers and phone characters are accepted"
 msgstr "Seuls les nombres et téléphones pictos sont acceptés"
 
-#: includes/lib/inc/fusion-app/helpers.php:679
+#: includes/lib/inc/fusion-app/helpers.php:682
 msgid "Importing Studio Content"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:680
+#: includes/lib/inc/fusion-app/helpers.php:683
 msgid "Importing Studio Content Failed"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:681
+#: includes/lib/inc/fusion-app/helpers.php:684
 msgid "Importing Studio Media:"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:682
+#: includes/lib/inc/fusion-app/helpers.php:685
 msgid "Failed to retrieve data from API"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:683
+#: includes/lib/inc/fusion-app/helpers.php:686
 msgid "Importing Prebuilt Page Content"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:684
+#: includes/lib/inc/fusion-app/helpers.php:687
 msgid "Importing Prebuilt Page Content Failed"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:685
+#: includes/lib/inc/fusion-app/helpers.php:688
 msgid "Importing Prebuilt Page Media:"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:686
+#: includes/lib/inc/fusion-app/helpers.php:689
 msgid "Plugin Installation Failed"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:687
+#: includes/lib/inc/fusion-app/helpers.php:690
 msgid "Importing Prebuilt Website Failed"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:689
+#: includes/lib/inc/fusion-app/helpers.php:692
 msgid "Something Went Wrong"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:690
+#: includes/lib/inc/fusion-app/helpers.php:693
 msgid ""
 "An error occured and the process could not be completed. Please check your "
 "error log for details."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:693
+#: includes/lib/inc/fusion-app/helpers.php:696
 msgid "Loading the next set of gallery items..."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:694
+#: includes/lib/inc/fusion-app/helpers.php:697
 msgid "Dummy Title Placeholder"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:697
+#: includes/lib/inc/fusion-app/helpers.php:700
 msgid "Add column"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:698
+#: includes/lib/inc/fusion-app/helpers.php:701
 msgid "Add row"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:699
+#: includes/lib/inc/fusion-app/helpers.php:702
 msgid "Align"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:700
+#: includes/lib/inc/fusion-app/helpers.php:703
 msgid "Align column center"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:701
+#: includes/lib/inc/fusion-app/helpers.php:704
 msgid "Align column left"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:702
+#: includes/lib/inc/fusion-app/helpers.php:705
 msgid "Align column right"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:704
+#: includes/lib/inc/fusion-app/helpers.php:707
 msgid "Bold"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:706
+#: includes/lib/inc/fusion-app/helpers.php:709
 msgid "Cell content (HTML)"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:707
+#: includes/lib/inc/fusion-app/helpers.php:710
 msgid "Clear content"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:708
+#: includes/lib/inc/fusion-app/helpers.php:711
 msgid "Clear all content"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:709
+#: includes/lib/inc/fusion-app/helpers.php:712
 msgid "Collapse editor"
 msgstr ""
 
 #. translators: The column letter, ex: B.
-#: includes/lib/inc/fusion-app/helpers.php:712
+#: includes/lib/inc/fusion-app/helpers.php:715
 msgid "Column %s options"
 msgstr ""
 
 #. translators: Number of columns.
-#: includes/lib/inc/fusion-app/helpers.php:715
+#: includes/lib/inc/fusion-app/helpers.php:718
 msgid "Delete %s columns"
 msgstr ""
 
 #. translators: Number of rows.
-#: includes/lib/inc/fusion-app/helpers.php:718
+#: includes/lib/inc/fusion-app/helpers.php:721
 msgid "Delete %s rows"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:719
+#: includes/lib/inc/fusion-app/helpers.php:722
 msgid "Duplicate column"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:720
+#: includes/lib/inc/fusion-app/helpers.php:723
 msgid "Duplicate columns"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:721
+#: includes/lib/inc/fusion-app/helpers.php:724
 msgid "Duplicate row"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:722
+#: includes/lib/inc/fusion-app/helpers.php:725
 msgid "Duplicate rows"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:723
-#: includes/lib/inc/fusion-app/helpers.php:725
+#: includes/lib/inc/fusion-app/helpers.php:726
+#: includes/lib/inc/fusion-app/helpers.php:728
 msgid "Edit as HTML"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:724
+#: includes/lib/inc/fusion-app/helpers.php:727
 msgid ""
 "The table markup, for changes the table editor does not offer. Shortcodes in "
 "cells are kept."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:726
+#: includes/lib/inc/fusion-app/helpers.php:729
 msgid "Expand editor"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:727
+#: includes/lib/inc/fusion-app/helpers.php:730
 msgid "Footer row"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:728
+#: includes/lib/inc/fusion-app/helpers.php:731
 msgid "First column header"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:729
+#: includes/lib/inc/fusion-app/helpers.php:732
 msgid "Header row"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:730
+#: includes/lib/inc/fusion-app/helpers.php:733
 msgid "No table found in the markup."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:731
+#: includes/lib/inc/fusion-app/helpers.php:734
 msgid "Insert column left"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:732
+#: includes/lib/inc/fusion-app/helpers.php:735
 msgid "Insert column right"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:733
+#: includes/lib/inc/fusion-app/helpers.php:736
 msgid "Insert row above"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:734
+#: includes/lib/inc/fusion-app/helpers.php:737
 msgid "Insert row below"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:735
+#: includes/lib/inc/fusion-app/helpers.php:738
 msgid ""
 "The table markup could not be read. Fix it below, or apply to start from a "
 "new table."
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:736
+#: includes/lib/inc/fusion-app/helpers.php:739
 #: includes/options/typography.php:1244
 msgid "Italic"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:739
+#: includes/lib/inc/fusion-app/helpers.php:742
 msgid "Open in new tab"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:740
+#: includes/lib/inc/fusion-app/helpers.php:743
 msgid "Remove link"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:742
+#: includes/lib/inc/fusion-app/helpers.php:745
 msgid "Make header rows up to here"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:743
+#: includes/lib/inc/fusion-app/helpers.php:746
 msgid "Merge cells"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:744
+#: includes/lib/inc/fusion-app/helpers.php:747
 msgid "More"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:746
+#: includes/lib/inc/fusion-app/helpers.php:749
 msgid "Move left"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:747
+#: includes/lib/inc/fusion-app/helpers.php:750
 msgid "Move right"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:749
+#: includes/lib/inc/fusion-app/helpers.php:752
 msgid ""
 "That is not possible with merged cells in the way, or for the last row or "
 "column."
 msgstr ""
 
 #. translators: 1: Number of rows, 2: number of columns.
-#: includes/lib/inc/fusion-app/helpers.php:751
+#: includes/lib/inc/fusion-app/helpers.php:754
 msgid "Pasted %1$s × %2$s cells"
 msgstr ""
 
 #. translators: The row number.
-#: includes/lib/inc/fusion-app/helpers.php:754
+#: includes/lib/inc/fusion-app/helpers.php:757
 msgid "Row %s options"
 msgstr ""
 
 #. translators: 1: Number of rows, 2: number of columns.
-#: includes/lib/inc/fusion-app/helpers.php:757
+#: includes/lib/inc/fusion-app/helpers.php:760
 msgid "%1$s × %2$s selected"
 msgstr ""
 
 #. translators: 1: Number of rows, 2: number of columns.
-#: includes/lib/inc/fusion-app/helpers.php:759
+#: includes/lib/inc/fusion-app/helpers.php:762
 msgid "%1$s rows × %2$s columns"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:760
+#: includes/lib/inc/fusion-app/helpers.php:763
 msgid "Split cell"
 msgstr ""
 
-#: includes/lib/inc/fusion-app/helpers.php:762
+#: includes/lib/inc/fusion-app/helpers.php:765
 msgid "Table tools"
 msgstr ""
 
@@ -18882,11 +18930,6 @@ msgstr ""
 "le bas de la barre latérale soit dans la fenêtre d'affichage, qui reste "
 "alors fixe lorsque vous faites défiler vers le bas. %s"
 
-#: includes/metaboxes/tabs/tab_sidebars.php:328
-#: includes/options/sidebars.php:107
-msgid "Both"
-msgstr "Les deux"
-
 # @ Avada
 #: includes/metaboxes/tabs/tab_sidebars.php:343
 #: includes/options/sidebars.php:131
@@ -19216,10 +19259,6 @@ msgstr "Sélectionnez un effet spécial pour le modèle pied."
 #: includes/metaboxes/tabs/tab_template.php:427
 msgid "Parallax"
 msgstr "Parallax"
-
-#: includes/metaboxes/tabs/tab_template.php:428
-msgid "Sticky"
-msgstr "Épinglé"
 
 #: includes/metaboxes/tabs/tab_template.php:446
 msgid "Select the background color for the header area."
